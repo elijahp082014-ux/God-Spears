@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "H": "god_spears:ender_spearhead",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "  H",
+    " S ",
+    "S  "
+  ],
+  "result": {
+    "id": "god_spears:ender_spear"
+  }
+}

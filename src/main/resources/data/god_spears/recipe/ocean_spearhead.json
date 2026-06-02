@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "H": "minecraft:heart_of_the_sea",
+    "N": "minecraft:nautilus_shell",
+    "P": "minecraft:prismarine"
+  },
+  "pattern": [
+    "PNP",
+    "NHN",
+    "PNP"
+  ],
+  "result": {
+    "id": "god_spears:ocean_spearhead"
+  }
+}

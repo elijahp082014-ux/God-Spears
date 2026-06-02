@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "god_spears",
+	"version": "1.0.0",
+	"name": "God Spears",
+	"description": "4 god spears crafted with spearheads, of which is the hardest to craft. Actually, let's just get to thje spears and abilities.",
+	"authors": [
+		"ElijahSonicboy"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/god_spears/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.elijahsonicboy.godspears.GodSpears"
+		],
+		"client": [
+			"net.elijahsonicboy.godspears.client.GodSpearsClient"
+		],
+		"fabric-datagen": [
+			"net.elijahsonicboy.godspears.client.GodSpearsDataGenerator"
+		]
+	},
+	"mixins": [
+		"god_spears.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

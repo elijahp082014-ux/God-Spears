@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "minecraft:amethyst_shard",
+    "C": "minecraft:copper_block",
+    "L": "minecraft:lightning_rod"
+  },
+  "pattern": [
+    "CLC",
+    "LAL",
+    "CLC"
+  ],
+  "result": {
+    "id": "god_spears:spark_spearhead"
+  }
+}

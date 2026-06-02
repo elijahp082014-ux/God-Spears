@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/spear_in_hand",
+  "textures": {
+    "layer0": "god_spears:item/pyro_spear_in_hand"
+  }
+}

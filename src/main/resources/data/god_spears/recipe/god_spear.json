@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "E": "god_spears:ender_spear",
+    "G": "god_spears:spark_spear",
+    "O": "god_spears:ocean_spear",
+    "P": "god_spears:pyro_spear",
+    "T": "minecraft:totem_of_undying"
+  },
+  "pattern": [
+    " P ",
+    "ETG",
+    " O "
+  ],
+  "result": {
+    "id": "god_spears:god_spear"
+  }
+}
